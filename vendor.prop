@@ -11,7 +11,7 @@ ro.crypto.metadata_init_delete_all_keys.enabled=true
 
 # udfpsProps
 ro.vendor.fingerprint.type=udfps_optical
-ro.vendor.fingerprint.sensor_location=876|2660|78
+ro.vendor.fingerprint.sensor_location=876|2613|78
 ro.vendor.fingerprint.request_touch_event=true
 
 # surfaceflinger
@@ -39,7 +39,7 @@ ro.carrier=wifi-only
 sys.brightness.disable_gamma_conversion=true
 
 # Fingerprint
-ro.vendor.fingerprint.rectangular_sensor_location=798,2582,953,2737
+ro.vendor.fingerprint.rectangular_sensor_location=798,2535,954,2691
 
 # Vibrator HAL
 ro.vendor.vibrator_hal.click_duration=60
