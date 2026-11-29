@@ -30,7 +30,7 @@ WITH_GMS_COMMS_SUITE := false
 PRODUCT_GMS_CLIENTID_BASE := android-samsung-ss
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc=$(call normalize-path-list,"gts9pwifixx-user 16 BP4A.251205.006 X810XXS6EZI2 release-keys") \
+    BuildDesc="gts9pwifixx-user 16 BP4A.251205.006 X810XXS6EZI2 release-keys" \
     BuildFingerprint=samsung/gts9pwifixx/gts9pwifi:16/BP4A.251205.006/X810XXS6EZI2:user/release-keys \
     DeviceProduct=gts9pwifixx \
     SystemName=gts9pwifixx
