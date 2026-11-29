@@ -16,7 +16,7 @@ TARGET_IS_TABLET := true
 DEVICE_PATH := device/samsung/gts9pwifi
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := gts9pwifi
+TARGET_OTA_ASSERT_DEVICE := gts9pwifi,gts9p
 
 # Display
 TARGET_SCREEN_DENSITY := 340
