@@ -1,4 +1,4 @@
-# All unpinned blobs are extracted from X710XXU4BXHB
+# All unpinned blobs are extracted from X810XXS6EZI2
 
 # ACDB
 vendor/etc/audconf/OPEN/acdb_cal.acdb
@@ -36,9 +36,11 @@ vendor/lib64/camera/com.qti.eeprom.sec2qcconversion.so
 vendor/lib64/camera/com.samsung.sensormodule.0_hynix_hi1337.bin
 vendor/lib64/camera/com.samsung.sensormodule.1_hynix_hi1337_front.bin
 vendor/lib64/camera/com.samsung.sensormodule.12_hynix_hi1337_front_full.bin
+vendor/lib64/camera/com.samsung.sensormodule.2_hynix_hi847_uw.bin
 vendor/lib64/camera/com.samsung.tuned.hynix_hi1337_front_full.bin
 vendor/lib64/camera/com.samsung.tuned.hynix_hi1337_front.bin
 vendor/lib64/camera/com.samsung.tuned.hynix_hi1337.bin
+vendor/lib64/camera/com.samsung.tuned.hynix_hi847_uw.bin
 vendor/lib64/camera/components/com.qti.eisv2.so
 vendor/lib64/camera/components/com.qti.eisv3.so
 vendor/lib64/camera/components/com.qti.hvx.addconstant.so
@@ -169,7 +171,7 @@ vendor/firmware/cs35l45-dsp1-spk-prot.bin
 vendor/firmware/cs35l45-dsp1-spk-prot.wmfw
 
 # Pen
-vendor/firmware/wez01_gts9.bin
+vendor/firmware/wez01_gts9p.bin
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.1-service-qti
@@ -240,7 +242,7 @@ vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_panel_w
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.json
-vendor/firmware/GTS9_ANA38407_AMSA10FA01.dat
+vendor/firmware/GTS9P_ANA38407_AMSA24VU05.dat
 
 # Sensors config
 vendor/etc/sensors/config/kailua_ak991x_5.json
@@ -258,8 +260,7 @@ vendor/lib64/sensors.ssc.so
  vendor/bin/hw/vendor.samsung.hardware.thermal@1.0-service
 
 # Touchscreen firmware
-vendor/firmware/tsp_stm/fts1ba90a_gts8p.bin
-vendor/firmware/tsp_stm/fts1ba90a_gts9.bin
+vendor/firmware/tsp_stm/fts1ba90a_gts9p.bin
 
 # Vendor firmware
 vendor/firmware/hpbtfw21.tlv
@@ -342,10 +343,8 @@ vendor/firmware/a740_zap.b00
 vendor/firmware/a740_zap.b01
 vendor/firmware/a740_zap.elf
 vendor/firmware/gmu_gen70200.bin
-vendor/firmware/abov/a96t396_gts9_wifi.bin
+vendor/firmware/abov/a96t396_gts9p_wifi.bin
 vendor/firmware/evass.mbn
-vendor/firmware/tsp_stm/fts1ba90a_gts8p.bin
-vendor/firmware/tsp_stm/fts1ba90a_gts9.bin
 vendor/firmware/vpu30_4v.mbn
 vendor/firmware/vpu20_4v.mbn
 vendor/firmware/vpu20_4v_unsigned.mbn
