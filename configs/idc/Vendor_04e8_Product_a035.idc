@@ -1,2 +1,2 @@
-pogo.list = EF-DX715:EF-DX710:EF-DX725:EF-DX720:Neos
+pogo.list = EF-DX815:EF-DX810:EF-DX825:EF-DX820:Neos
 keyboard.orientationAware = 0

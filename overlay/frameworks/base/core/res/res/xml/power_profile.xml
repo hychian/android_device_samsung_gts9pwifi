@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+
+     Galaxy Tab S9+ Wi-Fi (SM-X810) — convertido del power_profile stock
+     de X810XXS6EZI2 (framework-res de One UI 8.5).
+-->
 <device name="Android">
     <item name="none">0</item>
     <item name="ambient.on.display0">27</item>
@@ -159,8 +166,8 @@
     </array>
     <item name="cpu.suspend">7.7</item>
     <item name="cpu.idle">19.6</item>
-    <item name="battery.capacity">8160</item>
-    <item name="battery.typical.capacity">8400</item>
+    <item name="battery.capacity">9800</item>
+    <item name="battery.typical.capacity">10090</item>
     <item name="bluetooth.controller.idle">3.5</item>
     <item name="bluetooth.controller.rx">12</item>
     <item name="bluetooth.controller.tx">33</item>

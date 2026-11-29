@@ -16,8 +16,8 @@ TARGET_IS_WIFI-ONLY := true
 PRODUCT_CHARACTERISTICS := tablet
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 1600
-TARGET_SCREEN_WIDTH := 2560
+TARGET_SCREEN_HEIGHT := 1752
+TARGET_SCREEN_WIDTH := 2800
 
 # Set boot animation orientation and default display rotation to be landscape.
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
@@ -25,7 +25,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 
 # Init
 PRODUCT_PACKAGES += \
-    init.gts9wifi.rc
+    init.gts9pwifi.rc
 
 # Namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -68,7 +68,7 @@ PRODUCT_COPY_FILES += \
 
 # Display
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946950229009027.xml
+    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946390972742531.xml
 
 # FOD
 $(call soong_config_set,samsungUdfpsVars,udfps_zorder,0x20000000u)
@@ -82,4 +82,4 @@ $(call soong_config_set,samsungTouchVars,enableStylusMode,false)
 $(call inherit-product, device/samsung/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
-$(call inherit-product, vendor/samsung/gts9wifi/gts9wifi-vendor.mk)
+$(call inherit-product, vendor/samsung/gts9pwifi/gts9pwifi-vendor.mk)

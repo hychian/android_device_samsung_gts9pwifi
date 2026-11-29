@@ -5,21 +5,24 @@
 #
 
 # Include the common OEM chipset BoardConfig.
+# Super (PIT GTS9PWIFI_EUR_OPEN: 2860032 bloques x 4096; el common trae el valor del S23)
+BOARD_SUPER_PARTITION_SIZE := 11714691072
+
 include device/samsung/sm8550-common/BoardConfigCommon.mk
 
 # Tablet
 TARGET_IS_TABLET := true
 
-DEVICE_PATH := device/samsung/gts9wifi
+DEVICE_PATH := device/samsung/gts9pwifi
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := gts9wifi
+TARGET_OTA_ASSERT_DEVICE := gts9pwifi
 
 # Display
-TARGET_SCREEN_DENSITY := 350
+TARGET_SCREEN_DENSITY := 340
 
 # Kernel
-TARGET_KERNEL_CONFIG := gts9wifi_defconfig
+TARGET_KERNEL_CONFIG := gts9pwifi_defconfig
 
 # Kernel Modules
 BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load.recovery))
@@ -65,7 +68,7 @@ TARGET_USES_FOD_ZPOS := true
 TARGET_ADDITIONAL_GRALLOC_10_USAGE_BITS := 0x2000U | 0x400000000LL
 TARGET_USES_SAMSUNG_FINGERPRINT := true
 
-BOARD_RECOVERYIMAGE_PARTITION_SIZE := 104857600
+BOARD_RECOVERYIMAGE_PARTITION_SIZE := 109576192
 
 # SEPolicy (for bootanimation rotation)
 PRODUCT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
