@@ -1,41 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <displayConfiguration>
+    <!-- Nominal luminance from the SM-X810 stock framework overlay (X810XXS6EZI2,
+         config_screenBrightnessNits, 396 entries). SDM maps normalized backlight to
+         platform levels 1 through 395: value = (level - 1) / 394. Level 255 = 420 nits
+         (end of normal range, HBM starts at 256); level 395 = 650 nits. -->
     <screenBrightnessMap interpolation="linear">
         <point>
-            <value>0.007843138</value>
-            <nits>2.0</nits>
+            <value>0.000000000</value>
+            <nits>2.311</nits>
         </point>
         <point>
-            <value>0.05</value>
-            <nits>10.0</nits>
+            <value>0.017766497</value>
+            <nits>6.642</nits>
         </point>
         <point>
-            <value>0.15</value>
-            <nits>35.0</nits>
+            <value>0.038071066</value>
+            <nits>13.430</nits>
         </point>
         <point>
-            <value>0.30</value>
-            <nits>90.0</nits>
+            <value>0.078680203</value>
+            <nits>30.143</nits>
         </point>
         <point>
-            <value>0.45</value>
-            <nits>180.0</nits>
+            <value>0.119289340</value>
+            <nits>49.675</nits>
         </point>
         <point>
-            <value>0.55921053</value>
-            <nits>300.0</nits>
+            <value>0.159898477</value>
+            <nits>71.296</nits>
         </point>
         <point>
-            <value>0.75</value>
-            <nits>430.0</nits>
+            <value>0.241116751</value>
+            <nits>119.389</nits>
         </point>
         <point>
-            <value>1.0</value>
-            <nits>540.0</nits>
+            <value>0.322335025</value>
+            <nits>172.627</nits>
+        </point>
+        <point>
+            <value>0.403553299</value>
+            <nits>230.050</nits>
+        </point>
+        <point>
+            <value>0.484771574</value>
+            <nits>291.045</nits>
+        </point>
+        <point>
+            <value>0.565989848</value>
+            <nits>355.180</nits>
+        </point>
+        <point>
+            <value>0.644670051</value>
+            <nits>420.000</nits>
+        </point>
+        <point>
+            <value>0.647208122</value>
+            <nits>421.650</nits>
+        </point>
+        <point>
+            <value>0.728426396</value>
+            <nits>474.350</nits>
+        </point>
+        <point>
+            <value>0.809644670</value>
+            <nits>527.060</nits>
+        </point>
+        <point>
+            <value>0.890862944</value>
+            <nits>579.760</nits>
+        </point>
+        <point>
+            <value>0.972081218</value>
+            <nits>632.470</nits>
+        </point>
+        <point>
+            <value>0.997461929</value>
+            <nits>648.940</nits>
+        </point>
+        <point>
+            <value>1.000000000</value>
+            <nits>650.000</nits>
         </point>
     </screenBrightnessMap>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.55921053</transitionPoint>
+        <transitionPoint>0.644670051</transitionPoint>
         <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
         <minimumLux>8700</minimumLux>
         <timing>
