@@ -9,3 +9,9 @@ service x810-bootlog /system/bin/sh /system_ext/bin/x810-bootlog.sh
 
 on post-fs
     start x810-bootlog
+
+# Con el HAL de gadget (sys.usb.configfs=2) adbd lo arranca system_server
+# (UsbDeviceManager). Si system_server no llega a estabilizarse no hay adb:
+# arrancarlo ya en el arranque para poder diagnosticar.
+on property:sys.usb.configfs=2
+    start adbd
