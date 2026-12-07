@@ -18,7 +18,7 @@ getenforce > $D/selinux.txt 2>&1
 dmesg -w > $D/kmsg.txt 2>&1 &
 ( until logcat -b all -d >/dev/null 2>&1; do sleep 1; done
   log "logd listo"
-  logcat -b all -v threadtime > $D/logcat.txt 2>&1 ) &
+  logcat -b all -v threadtime -v uptime -f $D/logcat.txt -r 8192 -n 4 ) &
 t=0
 while true; do
   bc=$(getprop sys.boot_completed)
@@ -27,12 +27,11 @@ while true; do
     getprop | grep -E "init.svc\.|sys.usb|vold.|ro.crypto|bootanim|sys.boot"
     ps -A -o PID,PPID,STAT,TIME,NAME | grep -vE " \[|kworker"
   } >> $D/status.txt 2>&1
-  if [ "$bc" = 1 ] && [ ! -e $D/.done ]; then
-    log "boot_completed"; getprop > $D/props-completed.txt; touch $D/.done
+  if [ "$bc" = 1 ]; then
+    log "boot_completed"; getprop > $D/props-final.txt; sync
+    sleep 120; sync; log "fin (arranque completo)"; exit 0
   fi
-  # el servicio no debe salir: init mataría logcat y dmesg (mismo grupo de procesos)
-  if [ $t -ge 1800 ]; then log "30 min: paro las fotos de estado, sigo registrando"; sync; while true; do sleep 600; sync; done; fi
-  if [ ! -e $D/.done ] && [ $t -ge $LIMIT ]; then
+  if [ $t -ge $LIMIT ]; then
     log "limite ${LIMIT}s sin boot_completed"
     getprop > $D/props-final.txt
     ps -AT -o PID,TID,STAT,WCHAN,NAME > $D/threads-final.txt 2>&1
@@ -41,16 +40,10 @@ while true; do
     done > $D/stacks-final.txt 2>&1
     dmesg > $D/dmesg-final.txt 2>&1
     sleep 3; sync
-    if [ -e $B/noreboot ]; then
-      log "noreboot presente, no reinicio"; touch $D/.done
-    else
-      log "reboot recovery"; sync
-      setprop sys.powerctl reboot,recovery
-      sleep 60
-    fi
+    if [ -e $B/noreboot ]; then log "noreboot presente, no reinicio"; exit 0; fi
+    log "reboot recovery"; sync
+    setprop sys.powerctl reboot,recovery
+    exit 0
   fi
-  sz=$(stat -c %s $D/logcat.txt 2>/dev/null); if [ "${sz:-0}" -gt 157286400 ] && [ ! -e $D/.logfull ]; then
-    touch $D/.logfull; log "logcat.txt > 150 MB, paro logcat"; pkill -f "logcat -b all"
-  fi
-  sync; sleep 15; t=$((t+15))
+  sleep 15; t=$((t+15))
 done
