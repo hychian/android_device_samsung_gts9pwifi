@@ -83,8 +83,3 @@ $(call inherit-product, device/samsung/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/samsung/gts9pwifi/gts9pwifi-vendor.mk)
-# DEBUG TEMPORAL (build de diagnóstico): adb activo desde el arranque y sin autorización,
-# para sacar logcat del primer arranque. QUITAR antes de un build de uso diario.
-PRODUCT_PRODUCT_PROPERTIES += \
-    ro.adb.secure=0 \
-    persist.sys.usb.config=mtp,adb
