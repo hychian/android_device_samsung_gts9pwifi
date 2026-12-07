@@ -196,6 +196,7 @@ sec-direct-charger.ko
 sec-battery.ko
 sec_pd.ko
 snvm.ko
+snvm_plat.ko
 sec_thermistor.ko
 hwmon.ko
 a96t396.ko
