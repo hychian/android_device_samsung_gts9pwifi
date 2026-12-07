@@ -1,0 +1,47 @@
+# audio
+ro.audio.monitorRotation=true
+
+camera.disable_zsl_mode=1
+
+# Sdcard
+external_storage.casefold.enabled=1
+external_storage.projid.enabled=1
+external_storage.sdcardfs.enabled=0
+ro.crypto.metadata_init_delete_all_keys.enabled=true
+
+# udfpsProps
+ro.vendor.fingerprint.type=udfps_optical
+ro.vendor.fingerprint.sensor_location=800|2374|80
+ro.vendor.fingerprint.request_touch_event=true
+
+# surfaceflinger
+debug.sf.disable_backpressure=1
+debug.mdpcomp.logs=0
+debug.sf.treat_170m_as_sRGB=1
+ro.surface_flinger.primary_display_orientation=ORIENTATION_270
+persist.sys.sf.color_saturation=1.0
+
+# gpu
+ro.gfx.driver.1=com.qualcomm.qti.gpudrivers.kalama.api33
+
+# display
+ro.vendor.display.sensortype=2
+
+# DRM
+vendor.wv.oemcrypto.debug.enable_external_display_check=1
+vendor.wv.oemcrypto.debug.enable_hlos_data_path=true
+
+# Wifi-only
+ro.radio.noril=yes
+ro.carrier=wifi-only
+
+# Brightness
+sys.brightness.disable_gamma_conversion=true
+
+# Fingerprint
+ro.vendor.fingerprint.rectangular_sensor_location=721,2289,880,2448
+
+# Vibrator HAL
+ro.vendor.vibrator_hal.click_duration=60
+ro.vendor.vibrator_hal.texture_tick_duration=40
+ro.vendor.vibrator_hal.tick_duration=40
