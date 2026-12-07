@@ -1,0 +1,11 @@
+# DEBUG TEMPORAL: ver x810-bootlog.sh
+service x810-bootlog /system/bin/sh /system_ext/bin/x810-bootlog.sh
+    class core
+    user root
+    group root system log
+    seclabel u:r:su:s0
+    oneshot
+    disabled
+
+on post-fs
+    start x810-bootlog

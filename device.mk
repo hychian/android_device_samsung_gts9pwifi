@@ -88,3 +88,9 @@ $(call inherit-product, vendor/samsung/gts9pwifi/gts9pwifi-vendor.mk)
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.adb.secure=0 \
     persist.sys.usb.config=mtp,adb
+
+# DEBUG TEMPORAL: registro de arranque persistente en /cache (ver debug/x810-bootlog.sh).
+# QUITAR antes de un build de uso diario.
+PRODUCT_COPY_FILES += \
+    device/samsung/gts9pwifi/debug/x810-bootlog.sh:$(TARGET_COPY_OUT_SYSTEM_EXT)/bin/x810-bootlog.sh \
+    device/samsung/gts9pwifi/debug/x810-bootlog.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/x810-bootlog.rc

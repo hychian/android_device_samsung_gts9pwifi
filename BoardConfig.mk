@@ -72,3 +72,7 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 109576192
 
 # SEPolicy (for bootanimation rotation)
 PRODUCT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
+# DEBUG TEMPORAL: SELinux permisivo (solo vale en userdebug) para ver todas las
+# denegaciones sin que bloqueen el arranque. QUITAR antes de un build de uso diario.
+BOARD_BOOTCONFIG += androidboot.selinux=permissive
+BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
