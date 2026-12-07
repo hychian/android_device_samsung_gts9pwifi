@@ -83,3 +83,6 @@ $(call inherit-product, device/samsung/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/samsung/gts9pwifi/gts9pwifi-vendor.mk)
+# Aegis kernel: SysV IPC/NFS/IPv6 NAT (Droidspaces) are outside the GKI
+# kernel config requirements; do not fail the build on them.
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
