@@ -34,7 +34,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=samsung/gts9pwifixx/gts9pwifi:16/BP4A.251205.006/X810XXS6EZI2:user/release-keys \
     DeviceProduct=gts9pwifixx \
     SystemName=gts9pwifixx
-# DEBUG TEMPORAL (build de diagnóstico): Lineage fuerza ro.debuggable=0 en userdebug
-# (vendor/lineage/config/common.mk), e init entonces quita adb de persist.sys.usb.config.
-# QUITAR junto con el commit a54ce6e antes de un build de uso diario.
-PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG := false
