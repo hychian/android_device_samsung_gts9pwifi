@@ -11,11 +11,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
 # Inherit from gts9pwifi device
 $(call inherit-product, device/samsung/gts9pwifi/device.mk)
 
-# DEBUG TEMPORAL (build de diagnóstico): sin esto Lineage pone ro.debuggable=0 y
-# ro.adb.secure=1 en userdebug, e init quita adb de persist.sys.usb.config.
-# Tiene que ir antes de heredar common. QUITAR (junto con a54ce6e) antes de un build diario.
-WITH_ADB_INSECURE := true
-
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
@@ -39,3 +34,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=samsung/gts9pwifixx/gts9pwifi:16/BP4A.251205.006/X810XXS6EZI2:user/release-keys \
     DeviceProduct=gts9pwifixx \
     SystemName=gts9pwifixx
+# DEBUG TEMPORAL (build de diagnóstico): Lineage fuerza ro.debuggable=0 en userdebug
+# (vendor/lineage/config/common.mk), e init entonces quita adb de persist.sys.usb.config.
+# QUITAR junto con el commit a54ce6e antes de un build de uso diario.
+PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG := false
